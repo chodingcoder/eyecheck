@@ -1,0 +1,5 @@
+node_modules/
+.eyecheck/
+*.log
+*.tgz
+.DS_Store

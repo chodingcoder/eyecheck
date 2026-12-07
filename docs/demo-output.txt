@@ -1,0 +1,17 @@
+$ npx eyecheck localhost:5173
+eyecheck 0.1.0 · 1 page · desktop 1280x800, mobile 390x844 · 2.2s
+
+FAIL  3 errors, 1 warning
+
+http://localhost:5173
+  ERROR  http-error       GET /api/reviews → 404 (fetch)
+  ERROR  js-error         Cannot read properties of null (reading 'reviews')
+                          at /(index):44:53
+  ERROR  broken-image     Image did not load: /img/snake-plant.jpg (404)
+                          element: main#products > article.card > img
+  WARN   overflow         [mobile] Page is 720px wide on a 390px screen (sideways scrolling)
+                          caused by: div.promo (720px wide, ends at 720px)
+  "Tiny Plant Shop" · load 97ms · 5 requests · 5 KB · LCP 568ms · CLS 0
+  screenshots: .eyecheck/index-desktop.png  .eyecheck/index-mobile.png
+
+full report: .eyecheck/report.json

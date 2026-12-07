@@ -1,0 +1,48 @@
+{
+  "name": "eyecheck",
+  "version": "0.1.0",
+  "description": "Give your AI coding agent eyes. One command loads your page in a real browser and returns a short, readable report: JS errors, failed requests, broken images, mobile overflow, blank screens, visual diffs and screenshots.",
+  "keywords": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "cursor",
+    "smoke-test",
+    "web-testing",
+    "console-errors",
+    "visual-regression",
+    "screenshot",
+    "playwright",
+    "cli"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "eyecheck": "bin/eyecheck.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\"",
+    "typecheck": "tsc -p jsconfig.json",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

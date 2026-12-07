@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Game</title><link rel="icon" href="data:,"></head><body><h1 id="state">ready</h1><button id="start">Start</button><canvas id="c" width="300" height="150"></canvas><script>
+let t = 0, running = false;
+document.getElementById("start").onclick = () => { running = true; document.getElementById("state").textContent = "running"; };
+function frame(){ if (running) { t += 1/60; if (t > 5) throw new Error("enemy spawn crashed at 5s"); const x = document.getElementById("c").getContext("2d"); x.fillStyle = "hsl(" + (t*60) + ",80%,50%)"; x.fillRect(0,0,300,150); } requestAnimationFrame(frame); }
+requestAnimationFrame(frame);
+</script></body></html>

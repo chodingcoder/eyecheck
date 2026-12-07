@@ -1,0 +1,32 @@
+name: Bug report
+description: eyecheck missed a problem, reported a false alarm, or crashed
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did eyecheck report, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      description: The exact command and its full output (or .eyecheck/report.json).
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: page
+    attributes:
+      label: A page that shows it
+      description: The smallest HTML that reproduces it helps the most.
+      render: html
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: eyecheck 0.1.0, Node 24, Windows 11, Chrome 131
+    validations:
+      required: true
