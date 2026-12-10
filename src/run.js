@@ -140,7 +140,10 @@ export async function run(opts = {}) {
     for (const target of targets) {
       // "/about" means a path on the site we already have (dev server or earlier URL), never the disk root.
       const base = urls[0] || devServer?.url;
-      if (target.startsWith('/') && (base || !existsSync(target))) {
+      // "/tmp/page.html?x" is a file on disk with a query string, not a path on the site.
+      const queryAt = target.search(/[?#]/);
+      const onDisk = queryAt > 0 ? target.slice(0, queryAt) : target;
+      if (target.startsWith('/') && (base || !existsSync(onDisk))) {
         if (!base) throw new EyecheckError(`"${target}" is a path, but there is no site to put it on. Give a URL first.`);
         urls.push(new URL(target, base).href);
         continue;
