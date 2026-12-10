@@ -38,6 +38,16 @@ Checking properly means: start the dev server, open a browser, read the console,
 
 > eyecheck was designed by asking an AI coding agent one question: *"What tool do you wish you had?"*
 
+## Install
+
+**Requirements:** Node.js 22+ and any Chromium-based browser (Chrome, Edge, Brave or Chromium). No browser? `npx playwright install chromium`.
+
+For a global install, use the [npm package](https://www.npmjs.com/package/eyecheck):
+
+```bash
+npm install -g eyecheck
+```
+
 ## Quick start
 
 ```bash
@@ -52,8 +62,6 @@ Then teach your agents to use it — one command adds instructions to `CLAUDE.md
 ```bash
 npx eyecheck init
 ```
-
-**Requirements:** Node.js 22+ and any Chromium-based browser (Chrome, Edge, Brave or Chromium). No browser? `npx playwright install chromium`.
 
 ## What the output looks like
 
@@ -205,6 +213,8 @@ On GitHub Actions, eyecheck also posts annotations and writes a summary table to
       --json              print the JSON report instead of text
   -v, --verbose           also show notes and every finding
       --headed            show the browser window
+  -h, --help              show this help
+      --version           show the version
 ```
 
 Exit codes: `0` passed · `1` problems found · `2` could not run. Output goes to `.eyecheck/`, which ignores itself in git.
@@ -243,6 +253,15 @@ console.log(report.summary); // { errors: 0, warnings: 1, notes: 0 }
 - [ ] Config file for per-project defaults
 
 Ideas and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Development
+
+Clone this repository, then install dependencies and run the tests:
+
+```bash
+npm install
+npm test
+```
 
 ## License
 

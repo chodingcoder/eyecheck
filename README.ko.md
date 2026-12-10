@@ -31,6 +31,16 @@ AI 코딩 에이전트(Claude Code, Codex, Cursor, Copilot…)는 화면 코드�
 
 > eyecheck는 AI 코딩 에이전트에게 *"있었으면 하는 도구가 뭐야?"* 하고 물어서 나온 답입니다.
 
+## 설치
+
+**필요한 것:** Node.js 22 이상, 그리고 크로미움 계열 브라우저(Chrome, Edge, Brave, Chromium) 하나. 브라우저가 없으면 `npx playwright install chromium`을 실행하세요.
+
+전역으로 설치하려면 [npm 패키지](https://www.npmjs.com/package/eyecheck)를 쓰세요:
+
+```bash
+npm install -g eyecheck
+```
+
 ## 바로 써 보기
 
 ```bash
@@ -45,8 +55,6 @@ npx eyecheck :3000 /about /pricing      # 한 사이트의 여러 페이지
 ```bash
 npx eyecheck init
 ```
-
-**필요한 것:** Node.js 22 이상, 그리고 크로미움 계열 브라우저(Chrome, Edge, Brave, Chromium) 하나. 브라우저가 없으면 `npx playwright install chromium`을 실행하세요.
 
 ## 출력 예시
 
@@ -152,7 +160,21 @@ GitHub Actions에서는 주석(annotation)과 요약표도 자동으로 남깁�
 
 ## 종료 코드와 출력
 
+```text
+  -h, --help              show this help
+      --version           show the version
+```
+
 종료 코드는 `0` 통과, `1` 문제 있음, `2` 실행 못 함입니다. 결과물은 `.eyecheck/` 폴더에 저장되고, 이 폴더는 git에서 알아서 빠집니다. 전체 옵션은 `npx eyecheck --help`로 볼 수 있습니다.
+
+## 개발
+
+이 저장소를 내려받은 뒤 의존성을 설치하고 테스트를 실행하세요:
+
+```bash
+npm install
+npm test
+```
 
 ## 라이선스
 
