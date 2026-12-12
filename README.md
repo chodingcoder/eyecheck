@@ -20,6 +20,8 @@
 npx eyecheck localhost:5173
 ```
 
+> Not on npm yet: `npx github:chodingcoder/eyecheck localhost:5173` runs the same command straight from this repository.
+
 ## Why
 
 AI coding agents (Claude Code, Codex, Cursor, Copilot, Aider…) edit front-end code **blind**. They change a component, the build passes, and they say *"Done!"* — while the page throws an error, an image 404s, and the layout spills off the side of every phone.

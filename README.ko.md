@@ -13,6 +13,8 @@
 npx eyecheck localhost:5173
 ```
 
+> npm에 아직 올라가기 전이라면, 이 저장소에서 바로 같은 명령을 쓸 수 있습니다: `npx github:chodingcoder/eyecheck localhost:5173`
+
 ## 왜 만들었나
 
 AI 코딩 에이전트(Claude Code, Codex, Cursor, Copilot…)는 화면 코드를 **눈을 감은 채** 고칩니다. 컴포넌트를 바꾸고, 빌드가 통과하면 *"다 됐습니다!"* 라고 말합니다. 그사이 페이지에서는 오류가 나고, 이미지는 404가 뜨고, 휴대폰에서는 화면이 옆으로 넘칩니다.
